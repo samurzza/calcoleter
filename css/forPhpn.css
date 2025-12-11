@@ -1,0 +1,32 @@
+@media (min-width:320px) and (max-width:375px){
+    .calculator {
+        width: 90%;
+    }
+
+        :root {
+            --BOTTONrED: hsl(6, 63%, 50%);
+            --BOTTON: hsl(0, 0%, 90%);
+            --BOTTOyy: hsla(219, 100%, 84%, 0.88);
+            --TEXT: hsl(0, 100%, 100%);
+            --TEXTtwo: hsl(0, 100%, 100%);
+            --COLORoNE: hsl(223, 31%, 20%);
+            --COLORoNETWO: hsl(224, 36%, 15%);
+            --COLORoNETHREE: hsl(225, 21%, 49%);
+            --COLORoNEFOUR: hsl(222, 26%, 31%);
+            --span: hsl(0, 0%, 0%);
+            --shadowOne: hsl(224, 28%, 35%);
+            --shadowTwo: hsl(28, 16%, 65%);
+            --shadowThree: hsl(6, 70%, 34%);
+    
+            --spans: 160%
+        }
+
+        .theme p.thename {
+            right: 164px;
+        }
+         .linThree{
+            height: 58%;
+            padding: 15px;
+         }
+
+}

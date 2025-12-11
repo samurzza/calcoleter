@@ -1,0 +1,265 @@
+:root {
+    --BOTTONrED : hsl(6, 63%, 50%);
+    --BOTTON:hsl(0, 0%, 90%);
+    --BOTTOyy:hsla(219, 100%, 84%, 0.88);
+    --TEXT: hsl(0, 100%, 100%);
+    --TEXTtwo: hsl(0, 100%, 100%);
+    --COLORoNE: hsl(223, 31%, 20%);
+    --COLORoNETWO: hsl(224, 36%, 15%);
+    --COLORoNETHREE: hsl(225, 21%, 49%);
+    --COLORoNEFOUR: hsl(222, 26%, 31%);
+    --span:hsl(0, 0%, 0%);
+    --shadowOne:hsl(224, 28%, 35%);
+    --shadowTwo:hsl(28, 16%, 65%);
+    --shadowThree:hsl(6, 70%, 34%);
+
+    --spans: 250%
+}
+
+body {
+    background-color: var(--COLORoNEFOUR)    ;
+}
+
+* {
+    font-family: "Work Sans", sans-serif;
+    padding: 0;
+    margin: 0;
+    /* box-sizing: 0; */
+
+    transition: all 0.5s cubic-bezier(0.4, 0, 1, 1);
+}
+
+.calculator {
+    width: 500px;
+    height: 700px;
+    margin: 50px auto;
+    position: relative;
+}
+
+/* ++++++++++++++++++++++++++++++++++++++++++++++++++++ */
+/* linOne */
+/* ++++++++++++++++++++++++++++++++++++++++++++++++++++ */
+
+.linOne h1{
+    color: var(--TEXTtwo);
+
+}
+
+.linOne ul{
+    list-style: none;
+    color: var(--TEXTtwo);
+}
+
+.linOne ul li {
+    display: inline;
+    margin-left: 5px;
+    margin-right: 10px;
+}
+
+.linOne span.swithc {
+    width: 131px;
+    height: 14px;
+    padding: 5px;
+    background-color: var(--COLORoNE);
+    display: block;
+    border-radius: 15px;
+    text-align: center;
+    position: absolute;
+    right: 0;
+}
+
+.linOne .theme {
+    position: absolute;
+    right: 0;
+    top: 0;
+}
+
+.linOne span.swithc .ball {
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    background-color: var(--BOTTONrED);
+    transition: all .3s ease;
+}
+
+.stepOne {
+    margin-left: 0;
+}
+.stepTwo {
+    margin-left: 28px;
+}
+.stepThree {
+    margin-left: 57px;
+}
+.stepFour {
+    margin-left: 85px;
+}
+.stepFive {
+    margin-left: 115px;
+}
+
+.theme p.thename {
+    color: var(--TEXTtwo);
+    position: absolute;
+    right: 225px;
+    top: 22px;
+}
+
+/* ++++++++++++++++++++++++++++++++++++++++++++++++++++ */
+/* linTwo */
+/* ++++++++++++++++++++++++++++++++++++++++++++++++++++ */
+
+.calc {
+    width: 90%;
+    padding: 5%;
+    background-color: var(--COLORoNETWO);
+    height: 80px;
+    margin-top: 25px;
+    border-radius: 15px;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    color: var(--TEXTtwo);
+    font-size: xxx-large;
+}
+
+
+    /* ++++++++++++++++++++++++++++++++++++++++++++++++++++ */
+    /* linThree */
+    /* ++++++++++++++++++++++++++++++++++++++++++++++++++++ */
+
+    .linThree {
+        margin-top: 25px;
+        background-color: var(--COLORoNE);
+        border-radius: 10px;
+        height: 69%;
+        padding: 32px;
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        grid-template-rows: repeat(5, 1fr);
+        grid-gap: 21px;
+        grid-template-areas:
+                "num7 num8 num9 DEL"
+                "num4 num5 num6 place"
+                "num1 num2 num3 mainece"
+                "dot num0 slash darp"
+                "RESET RESET icwol icwol";
+    }
+
+    .linThree span  {
+        background-color: var(--BOTTON);
+        border-radius: 10px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-size: var(--spans);
+        
+        cursor: pointer;
+
+        transition: all 0.3s ease;
+        box-shadow: var(--shadowTwo) 0px 4px 0px 0px;
+                    
+    }
+    
+    .linThree span:hover {
+        background-color: var(--BOTTOyy);
+
+    }
+
+    .num0 {
+        grid-area: num0;
+        color: var(--span);
+    }
+
+    .num1 {
+        grid-area: num1;
+        color: var(--span);
+    }
+
+    .num2 {
+        grid-area: num2;
+        color: var(--span);
+    }
+
+    .num3 {
+        grid-area: num3;
+        color: var(--span);
+    }
+
+    .num4 {
+        grid-area: num4;
+        color: var(--span);
+    }
+
+    .num5 {
+        grid-area: num5;
+        color: var(--span);
+    }
+
+    .num6 {
+        grid-area: num6;
+        color: var(--span);
+    }
+
+    .num7 {
+        grid-area: num7;
+        color: var(--span);
+    }
+
+    .num8 {
+        grid-area: num8;
+        color: var(--span);
+    }
+
+    .num9 {
+        grid-area: num9;
+        color: var(--span);
+    }
+
+    .DEL {
+        grid-area: DEL;
+        background-color: var(--COLORoNETHREE) !important;
+        color: var(--TEXT);
+        box-shadow: var(--shadowOne) 0px 4px 0px 0px !important;
+    
+    }
+
+    .place {
+        grid-area: place;
+        color: var(--span);
+    }
+
+    .mainece {
+        grid-area: mainece;
+        color: var(--span);
+    }
+
+    .darp {
+        grid-area: darp;
+        color: var(--span);
+    }
+
+    .dot {
+        grid-area: dot;
+        color: var(--span);
+    }
+
+    .slash {
+        grid-area: slash;
+        color: var(--span);
+    }
+
+    .icwol {
+        grid-area: icwol;
+        background-color: var(--BOTTONrED) !important;
+        color: var(--TEXT) ;  
+        box-shadow: var(--shadowThree) 0px 4px 0px 0px !important;
+                    
+    }
+
+    .RESET {
+        grid-area: RESET;
+        background-color: var(--COLORoNETHREE) !important;
+        color: var(--TEXT);  
+        box-shadow: var(--shadowOne) 0px 4px 0px 0px !important ;
+    }
